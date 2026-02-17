@@ -1,0 +1,13 @@
+Month,Category,Sales,Region
+Jan,Electronics,12000,North
+Feb,Electronics,15000,North
+Mar,Electronics,17000,North
+Apr,Clothing,8000,South
+May,Clothing,9500,South
+Jun,Clothing,11000,South
+Jul,Groceries,6000,East
+Aug,Groceries,7200,East
+Sep,Groceries,8500,East
+Oct,Electronics,18000,West
+Nov,Electronics,20000,West
+Dec,Electronics,22000,West
